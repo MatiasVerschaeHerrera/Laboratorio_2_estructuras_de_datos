@@ -12,3 +12,22 @@ Wed Mar 25 11:40:48 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 d473171
+Wed Mar 25 11:48:21 PM UTC 2026: 
+ list.c | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:53:48: error: ‘Node’ has no member named ‘dato’; did you mean ‘data’?
+   53 |     if(list->current == NULL || list->current->dato == NULL)  return NULL;
+      |                                                ^~~~
+      |                                                data
+list.c:55:27: error: ‘Node’ has no member named ‘dato’; did you mean ‘data’?
+   55 |     return list->current->dato;
+      |                           ^~~~
+      |                           data
+list.c:56:1: error: control reaches end of non-void function [-Werror=return-type]
+   56 | }
+      | ^
+cc1: all warnings being treated as errors
+c79bff6
