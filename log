@@ -367,3 +367,21 @@ Thu Mar 26 07:39:53 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 86b0bee
+Thu Mar 26 07:51:45 PM UTC 2026: 
+ list.c | 20 +++++++++++++++++++-
+ 1 file changed, 19 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:139:40: error: expected ‘;’ before ‘}’ token
+  139 |         list->head = nodoEliminar->next
+      |                                        ^
+      |                                        ;
+  140 |     }
+      |     ~                                   
+list.c:143:36: error: ‘nodoElimina’ undeclared (first use in this function); did you mean ‘nodoEliminar’?
+  143 |         nodoEliminar->next->prev = nodoElimina->prev;
+      |                                    ^~~~~~~~~~~
+      |                                    nodoEliminar
+list.c:143:36: note: each undeclared identifier is reported only once for each function it appears in
+063f3d7
