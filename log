@@ -197,3 +197,16 @@ Thu Mar 26 12:37:17 AM UTC 2026:
  tests:  10|2
 total_score: 40/60
 678e07d
+Thu Mar 26 12:42:00 AM UTC 2026: 
+ list.c | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:132:24: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  132 |     int datoEliminar = list->current->data;
+      |                        ^~~~
+list.c:134:12: error: returning ‘int’ from a function with return type ‘void *’ makes pointer from integer without a cast [-Wint-conversion]
+  134 |     return datoEliminar;
+      |            ^~~~~~~~~~~~
+a281972
