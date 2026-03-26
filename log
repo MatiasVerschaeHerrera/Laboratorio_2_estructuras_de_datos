@@ -237,3 +237,16 @@ list.c:38:9: error: expected identifier or ‘(’ before ‘->’ token
    38 |     List->next = NULL;
       |         ^~
 e867af6
+Thu Mar 26 06:54:21 PM UTC 2026: 
+ list.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:37:15: error: ‘List’ {aka ‘struct List’} has no member named ‘prev’
+   37 |     listaNueva->prev = NULL;
+      |               ^~
+list.c:38:15: error: ‘List’ {aka ‘struct List’} has no member named ‘next’
+   38 |     listaNueva->next = NULL;
+      |               ^~
+626cc6d

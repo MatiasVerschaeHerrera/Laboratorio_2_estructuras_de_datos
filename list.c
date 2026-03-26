@@ -33,9 +33,9 @@ Node * createNode(void * data) {
 
 List * createList() {
     List* listaNueva = (List*) malloc(sizeof(List));
-    List->head = NULL;
-    List->prev = NULL;
-    List->next = NULL;
+    listaNueva->head = NULL;
+    listaNueva->prev = NULL;
+    listaNueva->next = NULL;
     return listaNueva;
 }
 
