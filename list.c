@@ -136,7 +136,7 @@ void * popCurrent(List * list) {
         nodoEliminar->prev->next = nodoEliminar->next;
     }
     else{
-        list->head = nodoEliminar->next
+        list->head = nodoEliminar->next;
     }
 
     if(nodoEliminar->next != NULL){
