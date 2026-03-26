@@ -101,10 +101,12 @@ void pushCurrent(List * list, void * data) {
         list->current  = nuevoNodo;
     }
     else{
-        list->current->next->next->prev = nuevoNodo;
-        list->current->next = nuevoNodo;
         nuevoNodo->prev = list->current;
-        nuevoNodo->next = list->current->next->next;
+        nuevoNodo->next = list->current->next;
+        if(list->current->next != NULL){
+            list->current->next->prev = nuevoNodo;
+        }
+        list->current->next = nuevoNodo;
     }
     list->current = nuevoNodo;
 }
