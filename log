@@ -385,3 +385,16 @@ list.c:143:36: error: ‘nodoElimina’ undeclared (first use in this function);
       |                                    nodoEliminar
 list.c:143:36: note: each undeclared identifier is reported only once for each function it appears in
 063f3d7
+Thu Mar 26 07:51:58 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:139:40: error: expected ‘;’ before ‘}’ token
+  139 |         list->head = nodoEliminar->next
+      |                                        ^
+      |                                        ;
+  140 |     }
+      |     ~                                   
+858b89f
