@@ -103,7 +103,7 @@ void pushCurrent(List * list, void * data) {
     }
     else{
         nuevoNodo->next = list->current->next;
-        nuevoNodo->prev = list->current->prev;
+        nuevoNodo->prev = list->current;
         list->current = nuevoNodo;
     }
 }
