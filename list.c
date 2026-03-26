@@ -96,7 +96,7 @@ void pushBack(List * list, void * data) {
 
 void pushCurrent(List * list, void * data) {
     Node* nuevoNodo = createNode(data);
-    /*if(list->head == NULL){
+    if(list->head == NULL){
         list->head = nuevoNodo;
         list->tail = nuevoNodo;
         list->current = nuevoNodo;
@@ -110,8 +110,7 @@ void pushCurrent(List * list, void * data) {
         nuevoNodo->next = list->current->next;
         nuevoNodo->prev = list->current;
         list->current = nuevoNodo;
-    }*/
-    nuevoNodo->next->prev = nuevoNodo;
+    }
 }
 
 void * popFront(List * list) {
