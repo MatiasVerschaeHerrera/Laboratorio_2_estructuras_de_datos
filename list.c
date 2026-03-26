@@ -32,11 +32,7 @@ Node * createNode(void * data) {
 // Recuerda reservar memoria al puntero usando malloc o calloc.
 
 List * createList() {
-    List* nuevaLista = (List*) malloc(sizeof(List));
-    nuevaLista->head = NULL;
-    nuevaLista->tail = NULL;
-    nuevaLista->current = NULL;
-    return nuevaLista;
+     return NULL;
 }
 
 // 2. Programe las funciones void * firstList(List * list) y void * nextList(List * list).
@@ -44,15 +40,11 @@ List * createList() {
 //   - La segunda función retorna el dato del nodo a continuación del current y actualiza el current para que apunte a ese nodo.
 
 void * firstList(List * list) {
-    if(list->head == NULL) return NULL;
-    list->current = list->head;
-    return list->head->data;
+    return NULL;
 }
 
 void * nextList(List * list) {
-    if(list->current == NULL || list->current->next == NULL) return NULL;
-    list->current = list->current->next;
-    return list->current->data;
+    return NULL;
 }
 
 // 3. Programe las funciones void * lastList(List * list) y void * prevList(List * list).
@@ -60,31 +52,17 @@ void * nextList(List * list) {
 //   - La segunda función retorna el dato del nodo anterior a current y actualiza el current para que apunte a ese nodo.
 
 void * lastList(List * list) {
-    if(list->tail == NULL) return NULL;
-    list->current = list->tail;
-    return list->tail->data;
+    return NULL;
 }
 
 void * prevList(List * list) {
-    if(list->current == NULL || list->current->prev == NULL) return NULL;
-    list->current = list->current->prev;
-    return list->current->data;
+    return NULL;
 }
 
 // 4. Programe la función void pushFront(List * list, void * data), la cual agrega un dato al comienzo de la lista.
 // Puede utilizar la función Node* createNode(void * data) la cual crea, incializa y retorna un nodo con el dato correspondiente.
 
 void pushFront(List * list, void * data) {
-    Node* nuevoNodo = createNode(data);
-    if(list->head == NULL){
-        list->head = nuevoNodo;
-        list->tail = nuevoNodo;
-    }
-    else{
-        nuevoNodo->next = list->head;
-        list->head->prev = nuevoNodo;
-        list->head = nuevoNodo;
-    }
 }
 
 void pushBack(List * list, void * data) {
@@ -95,22 +73,6 @@ void pushBack(List * list, void * data) {
 // 5. Programe la función void pushCurrent(List * list, void* data), la cual agrega un dato a continuación del nodo apuntado por list->current.
 
 void pushCurrent(List * list, void * data) {
-    Node* nuevoNodo = createNode(data);
-    if(list->head == NULL){
-        list->head = nuevoNodo;
-        list->tail = nuevoNodo;
-        list->current = nuevoNodo;
-    }
-    else if(list->current == NULL){
-        list->head = nuevoNodo;
-        list->tail = nuevoNodo;
-        list->current = nuevoNodo;
-    }
-    else{
-        nuevoNodo->next = list->current->next;
-        nuevoNodo->prev = list->current;
-        list->current = nuevoNodo;
-    }
 }
 
 void * popFront(List * list) {
@@ -127,11 +89,7 @@ void * popBack(List * list) {
 // Nota: El current debe quedar apuntando al nodo siguiente del eliminado.
 
 void * popCurrent(List * list) {
-    list->current->prev->next = list->current->next;
-    list->current->next->prev = list->current->prev;
-    void* datoEliminar = list->current->data;
-    list->current = list->current->next;
-    return datoEliminar;
+    return NULL;
 }
 
 void cleanList(List * list) {
