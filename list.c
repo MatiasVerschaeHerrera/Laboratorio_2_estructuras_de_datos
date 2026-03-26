@@ -79,13 +79,13 @@ void pushFront(List * list, void * data) {
     if(list->head == NULL){
         list->head = nuevoNodo;
         list->tail =  nuevoNodo;
-        list->current = nuevoNodo;
     }
     else{
         list->head->prev = nuevoNodo;
         nuevoNodo->next = list->head;
         list->head = nuevoNodo;
     }
+    list->current = nuevoNodo;
 }
 
 void pushBack(List * list, void * data) {
