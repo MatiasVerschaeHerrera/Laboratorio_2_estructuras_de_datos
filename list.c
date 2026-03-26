@@ -77,7 +77,7 @@ void * prevList(List * list) {
 void pushFront(List * list, void * data) {
     Node* nuevoNodo = createNode(data);
     list->head->prev = nuevoNodo;
-    list->nuevoNodo->next = list->head;
+    nuevoNodo->next = list->head;
     list->head = nuevoNodo;
 }
 

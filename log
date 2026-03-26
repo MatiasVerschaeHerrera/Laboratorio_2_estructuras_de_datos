@@ -321,3 +321,8 @@ list.c:80:9: error: ‘List’ {aka ‘struct List’} has no member named ‘nu
    80 |     list->nuevoNodo->next = list->head;
       |         ^~
 7a33004
+Thu Mar 26 07:14:47 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|0
+7cc59ac
