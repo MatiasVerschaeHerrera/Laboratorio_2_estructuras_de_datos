@@ -50,7 +50,7 @@ void * firstList(List * list) {
 }
 
 void * nextList(List * list) {
-    if(list->current == NULL || list->current->next == NULL) return NULL;
+    if(list->current->next == NULL) return NULL;
     list->current = list->current->next;
     return list->current->data;
 }
@@ -66,7 +66,7 @@ void * lastList(List * list) {
 }
 
 void * prevList(List * list) {
-    return NULL;
+    
 }
 
 // 4. Programe la función void pushFront(List * list, void * data), la cual agrega un dato al comienzo de la lista.
